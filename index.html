@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculater</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- ----------------- Simple Calculater---------------- -->
+
+    <div class="d-flex justify-content-center flex-column align-items-center Caculater gap-2 ">
+        <input type="text" class="userRead w-25 bg-dark" id="display" readonly  placeholder="0">
+
+        <div class="row gap-2 w-25">
+            <button class="btn btn-lg bg-dark text-success  col-3" onclick="clearDisplay()" >Ac</button>
+            <button class="btn btn-lg bg-dark text-success  col-3" onclick="delChar()" >Del</button>
+            <button class="btn btn-lg bg-dark text-success  col-3" onclick="press('%')" >%</button>
+            <button class="btn btn-lg bg-dark text-success  col-2" onclick="press('/')" >/</button>
+        </div> 
+        <div class="row gap-2 w-25"> 
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(7)" >7</button>
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(8)" >8</button>
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(9)" >9</button>
+            <button class="btn btn-lg bg-dark text-success col-2" onclick="press('*')" >x</button>
+        </div> 
+        <div class="row gap-2 w-25"> 
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(4)"  >4</button>
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(5)" >5</button>
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(6)" >6</button>
+            <button class="btn btn-lg bg-dark text-success col-2" onclick="press('-')" >-</button>
+        </div> 
+        <div class="row gap-2 w-25"> 
+            <button class="btn btn-lg bg-dark text-white col-3"  onclick="press(1)">1</button>
+            <button class="btn btn-lg bg-dark text-white col-3"  onclick="press(2)">2</button>
+            <button class="btn btn-lg bg-dark text-white col-3"  onclick="press(3)">3</button>
+            <button class="btn btn-lg bg-dark text-success col-2" onclick="press('+')">+</button>
+        </div> 
+ 
+        <div class="row gap-2 w-25"> 
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press(0)" value="0">0</button>
+            <button class="btn btn-lg bg-dark text-white col-3"   onclick="press('.')" value=".">.</button>
+            <button class="btn btn-lg bg-danger text-white col-5" onclick="calCulate()" >=</button>
+        </div> 
+      
+    </div>
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="./app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</html>
