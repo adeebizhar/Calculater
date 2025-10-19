@@ -36,6 +36,7 @@ box-sizing: border-box;
 font-family: Arial, Helvetica, sans-serif;
 user-select: none;
 border: none;
+
 }
 
 body{
@@ -52,7 +53,8 @@ body{
 min-width: 240px;
 padding: 10px;
 background-color: #243441;
-border-radius: 20px;
+border-radius: 25px;
+box-shadow:5px 5px 5px  black;
 }
 
 .calcuBody{
@@ -138,5 +140,5 @@ box-shadow: 7px 7px 6px black;
 font-size: 18px;
 font-weight: 600;
 box-shadow: 7px 7px 6px black;
-width: 105px;
+width: 107px;
 }

@@ -170,7 +170,7 @@ for (let i = 0; i < text.length -1; i++) {
 
 if (erroeFound) {
   display.value = "Error";
-  
+  isResultShown = false;
 } else {
   display.value = eval(text);
   isResultShown = true;
