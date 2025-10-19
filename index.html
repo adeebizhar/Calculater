@@ -12,7 +12,7 @@
 
     <!-- ----------------- Simple Calculater---------------- -->
 
-    <div class="d-flex justify-content-center flex-column align-items-center Caculater gap-2 ">
+    <!-- <div class="d-flex justify-content-center flex-column align-items-center Caculater gap-2 ">
         <input type="text" class="userRead w-25 bg-dark" id="display" readonly  placeholder="0">
 
         <div class="row gap-2 w-25">
@@ -46,9 +46,32 @@
             <button class="btn btn-lg bg-danger text-white col-5" onclick="calCulate()" >=</button>
         </div> 
       
+    </div> -->
+
+<div class="calCulter">
+    <input type="text" id="display" class="userRead" placeholder="0" readonly>
+<div class="calcuBody">
+    <button class="button symb"   onclick="allClear()">C</button>
+    <button class="button symb"   onclick="delChar()"><i class="fa-solid fa-delete-left"></i></button>
+    <button class="button symb"   onclick="press('%')">%</button>
+    <button class="button symb"   onclick="press('/')"><i class="fa-solid fa-divide"></i></button>
+    <button class="button"        onclick="press(7)">7</button>
+    <button class="button"        onclick="press(8)">8</button>
+    <button class="button"        onclick="press(9)">9</button>
+    <button class="button symb"   onclick="press('*')">x</button>
+    <button class="button"        onclick="press(4)">4</button>
+    <button class="button"        onclick="press(5)">5</button>
+    <button class="button"        onclick="press(6)">6</button>
+    <button class="button symb"   onclick="press('-')"><i class="fa-solid fa-minus"></i></button>
+    <button class="button"        onclick="press(1)">1</button>
+    <button class="button"        onclick="press(2)">2</button>
+    <button class="button"        onclick="press(3)">3</button>
+    <button class="button symb"   onclick="press('+')"><i class="fa-solid fa-plus"></i></button>
+    <button class="button"        onclick="press(0)" >0</button>
+    <button class="button"        onclick="press('.')" >.</button>
+    <button class=" Equal" onclick="calCulate()" >=</button>
     </div>
-
-
+</div>
 
 
 
