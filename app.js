@@ -117,7 +117,9 @@ console.log("Javascript Connected");
 
 // -------3rd version----------
 
+
 let display = document.getElementById("display");
+
 
 isResultShown = false;
 
@@ -126,18 +128,26 @@ function press(val) {
 if (display.value === "Error") {
   display.value = "";
   
-}else if (isResultShown) {
-  display.value = "";
-  isResultShown = false;
+  
+} 
+
+if (isResultShown) {
+  if ("+-*/%".includes(val)) {
+    isResultShown = false;
+  }else{
+display.value = "";
+
+isResultShown = false;
+  }
 }
 
 
   display.value += val;
-
 }
 
 function allClear() {
   display.value = "";
+ 
 
 }
 
@@ -147,22 +157,25 @@ function delChar() {
 }
 
 function calCulate() {
-  text = display.value;
-  opt = "+-/*%.";
+  let text = display.value;
+  let opt = "+/*%.";
 
   if (text === "") {
-    text = "";
-    
-  } else if(opt.includes(text[0]) || opt.includes(text[text.length -1]) ) {
+    display.value = "";
+   
+    return;
+  } else if(opt.includes(text[0]) || opt.includes(text[text.length -1]) || text[text.length -1] === '-') {
     display.value = "Error";
-  
+    
+  return;
   }
 
 let erroeFound = false;
+let opt1 = "-+/*%."
 
 for (let i = 0; i < text.length -1; i++) {
   
-  if (opt.includes(text[i]) && opt.includes(text[i + 1])) {
+  if (opt1.includes(text[i]) && opt1.includes(text[i + 1])) {
     erroeFound =  true;
   break;
   }
@@ -170,6 +183,7 @@ for (let i = 0; i < text.length -1; i++) {
 
 if (erroeFound) {
   display.value = "Error";
+
   isResultShown = false;
 } else {
   display.value = eval(text);
