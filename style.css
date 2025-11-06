@@ -29,125 +29,126 @@ button{
   
 } */
 
-*{
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-font-family: Arial, Helvetica, sans-serif;
-user-select: none;
-border: none;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+    border: none;
 
 }
 
-body{
+body {
     background-color: burlywood;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    
+
 }
 
-.calCulter{
-    
-width: 245px;
-padding: 8px;
-background-color: #243441;
-border-radius: 25px;
-box-shadow:5px 5px 5px  black;
+.calCulter {
+
+    width: 265px;
+    padding: 8px;
+    background-color: #243441;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px black;
 }
 
-.calcuBody{
+.calcuBody {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
- background-color: #243441;
- gap: 15px;
- height: 295px;
-padding: px;
-border: none;
+    background-color: #243441;
+    gap: 12px;
+    height: 366px;
+    padding: px;
+    border: none;
     border-radius: 10px;
     cursor: pointer;
-font-size: 18px;
-font-weight: 600;
+    font-size: 18px;
+    font-weight: 600;
     box-shadow: 6px 5px 3px #243441;
-    color:rgb(240, 176, 118);
-    margin-top: px;
+    color: rgb(240, 176, 118);
+    margin-top: 10px;
 }
 
-.userRead{
-    height: 125px;
+.userRead {
+    height: 135px;
     width: 220px;
     color: white;
-    font-size: 21px;
+    font-size: 29px;
     text-align: right;
-background-color: #243441;
+    background-color: #243441;
 }
 
-.inpt{
-      height: 70px;
+.inpt {
+    height: 70px;
     width: 220px;
     color: white;
     font-size: 25px;
     text-align: right;
-background-color: #243441;
+    background-color: #243441;
 }
 
-input{
+input {
     border: none;
     outline: none;
 }
 
-.button{
-    background-color: #243441  ;
+.button {
+    background-color: #243441;
     border: none;
     border-radius: 10px;
     cursor: pointer;
-font-size: 18px;
-font-weight: 600;
+    font-size: 18px;
+    font-weight: 600;
     box-shadow: 7px 7px 6px black;
-    color:white;
+    color: white;
+height: 50px;
 
-    
 }
 
-.button:hover{
-    background-color: #243441  ;
+.button:hover {
+    background-color: #243441;
     border: none;
     border-radius: 14px;
     cursor: pointer;
-font-size: 18px;
-font-weight: 600;
+    font-size: 18px;
+    font-weight: 600;
     box-shadow: 7px 7px 6px black;
-    color:white;
-transition: 0.2s;
+    color: white;
+    transition: 0.2s;
 }
 
 
-.symb{
+.symb {
     color: rgb(240, 176, 118);
 }
 
-.Equal{
+.Equal {
     grid-column: span 2;
-     color: rgb(240, 176, 118);
-     background-color: #243441  ;
+    color: rgb(240, 176, 118);
+    background-color: #243441;
     border: none;
     border-radius: 10px;
     cursor: pointer;
-font-size: 18px;
-font-weight: 600;
-box-shadow: 7px 7px 6px black;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 7px 7px 6px black;
+    height: 55px;
 }
 
-.Equal:hover{
-     grid-column: span 2;
-     color: whitesmoke;
-     background-color: #243441  ;
+.Equal:hover {
+    grid-column: span 2;
+    color: whitesmoke;
+    background-color: #243441;
     border: none;
     border-radius: 14px;
     cursor: pointer;
-font-size: 18px;
-font-weight: 600;
-box-shadow: 7px 7px 6px black;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 7px 7px 6px black;
 
 }
